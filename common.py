@@ -46,7 +46,8 @@ except ImportError:  # pragma: no cover
 # =============================================================================
 # Paths & configuration
 # =============================================================================
-DEFAULT_DATA_DIR = "/sdf/data/atlas/g/HFSWorkshop/data"
+#DEFAULT_DATA_DIR = "/sdf/data/atlas/g/HFSWorkshop/data"
+DEFAULT_DATA_DIR = "/eos/user/w/wul/HFSWorkshop/data"
 DATA_DIR = Path(os.environ.get("HFSF_DATA") or DEFAULT_DATA_DIR)
 # Plots go to ./plots by default (ignored by git: the repositories are public).
 PLOT_DIR = Path(os.environ.get("HFSF_PLOT_DIR") or "plots")
